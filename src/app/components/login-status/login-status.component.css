@@ -1,0 +1,47 @@
+.security-btn {
+  position: relative;
+  right: 10px;
+  min-width: 85px;
+  color: #fff9f2;
+  border: 2px solid #d4af37;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #a8551a, #d4af37, #ff9e2c);
+  font-family: "Noto Serif Telugu", serif;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  padding: 8px 14px;
+  box-shadow: 0 2px 6px rgba(107, 36, 12, 0.3);
+}
+
+.security-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #d4af37;
+  background: linear-gradient(90deg, #ff9e2c, #d4af37, #a8551a);
+}
+
+.btn-margin {
+    margin-right: 5px !important;
+}
+
+.login-status-header {
+    display:-webkit-box;
+    display:-webkit-flex;
+    display:-moz-box;
+    display:-ms-flexbox;
+    display:flex
+}
+
+.login-status-user-info {
+    line-height:20px;
+    margin-top: 10px;
+    border:1px;
+    padding:0 17px;
+    -webkit-border-radius:3px;
+    -moz-border-radius:3px;
+    border-radius:3px;
+    -webkit-transition:all .5s ease;
+    -o-transition:all .5s ease;
+    -moz-transition:all .5s ease;
+    transition:all .5s ease
+}

@@ -1,0 +1,42 @@
+.login-modal-content {
+  position: relative;
+  background: transparent;
+  border-radius: 12px;
+  padding: 0;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3);
+  max-width: 480px;
+  width: 90%;
+  overflow: hidden;
+}
+
+.login-modal-content::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("/assets/images/Iframebg_ss.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: blur(6px) brightness(0.8);
+  z-index: 0;
+}
+
+#okta-sign-in-widget {
+  background-image: url('/assets/images/Iframebg_ss.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.okta-sign-in {
+  background-color: rgba(131, 3, 12, 0.95);
+  border-radius: 10px;
+  padding: 25px;
+}
+
+#okta-sign-in .auth-org-logo {
+  height: 70px !important;
+  max-height: 70px !important;
+}

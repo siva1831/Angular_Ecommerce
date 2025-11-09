@@ -1,0 +1,27 @@
+<div class="chatbot-container" [class.open]="isOpen">
+  <div class="chatbot-header" (click)="toggleChat()">
+    <span>💬 Ilaa Assistant</span>
+    <button class="close-btn" *ngIf="isOpen">×</button>
+  </div>
+
+  <div class="chat-window" *ngIf="isOpen">
+    <div class="messages">
+      <div
+        *ngFor="let msg of messages"
+        class="message"
+        [ngClass]="{ 'user': msg.sender === 'user', 'bot': msg.sender === 'bot' }"
+      >
+        {{ msg.text }}
+      </div>
+    </div>
+
+    <div class="chat-input">
+      <input
+        [(ngModel)]="userInput"
+        (keyup.enter)="sendMessage()"
+        placeholder="Ask me anything..."
+      />
+      <button (click)="sendMessage()">Send</button>
+    </div>
+  </div>
+</div>

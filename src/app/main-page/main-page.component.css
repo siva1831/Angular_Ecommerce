@@ -1,0 +1,219 @@
+.main-page {
+  min-height: 100vh;
+  background-image: url('../../assets/images/Mainpage_bg.jpeg');
+  display: flex;
+  flex-direction: column;
+  font-family: "Noto Serif Telugu", serif;
+}
+
+ .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 250, 240, 0.85);
+  padding: 15px 40px;
+  border-bottom: 2px solid #d4af37;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+} 
+
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.logo img {
+  height: 60px;
+}
+
+.search-bar {
+  flex: 1;
+  text-align: center;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Main Content */
+.content {
+  flex: 1;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section-title {
+  color: #4b2e05;
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+/* Category Cards */
+.categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.category-card {
+  width: 220px;
+  height: 260px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.4s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.category-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+}
+
+.card-content img {
+  width: 100%;
+  height: 70%;
+  object-fit: cover;
+}
+
+.card-content h3 {
+  margin: 10px 0;
+  color: #4b2e05;
+  font-size: 18px;
+}
+
+/* Footer */
+.footer {
+  background: linear-gradient(270deg, #a8551a, #d4af37, #ff9e2c, #6b240c);
+  background-size: 800% 800%;
+  animation: gradientFlow 15s ease infinite;
+  color: #fdf3e7;
+  text-align: center;
+  font-family: "Noto Serif Telugu", serif;
+  padding: 20px 0;
+  font-size: 15px;
+  border-top: 2px solid #d4af37;
+}
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-text {
+  font-size: 16px;
+  color: #fdf3e7;
+  margin: 5px 0;
+  animation: fadeInText 3s ease-in;
+}
+
+@keyframes fadeInText {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.social-icons a {
+  color: #d4af37;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #fff;
+  text-shadow: 0 0 8px #d4af37;
+  transform: scale(1.2);
+}
+
+.footer-links {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.footer-links a {
+  color: #fdf3e7;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #d4af37;
+  text-decoration: underline;
+}
+.categories-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 60px 0;
+  min-height: 70vh;
+}
+
+.category-card {
+  position: relative;
+  width: 250px;
+  height: 320px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(107, 36, 12, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.category-card:hover img {
+  transform: scale(1.1);
+}
+
+.category-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(180deg, transparent, rgba(107, 36, 12, 0.9));
+  color: #fff9f2;
+  text-align: center;
+  padding: 20px 0;
+  font-family: "Noto Serif Telugu", serif;
+  transition: background 0.3s ease;
+}
+
+.overlay h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}

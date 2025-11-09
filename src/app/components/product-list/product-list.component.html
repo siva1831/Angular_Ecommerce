@@ -1,0 +1,67 @@
+<div class="product-list-page"  [ngStyle]="{'background-image': backgroundImage}">
+  <!-- Header (same as main page) -->
+  <header class="header">
+    <div class="logo">
+      <img src="../../assets/images/Logo_ss.png" alt="Ilaa Logo" />
+    </div>
+
+    <div class="search-bar">
+      <app-search></app-search>
+    </div>
+
+    <div class="header-right">
+      <app-login-status class="mr-4"></app-login-status>
+      <app-cart-status></app-cart-status>
+    </div>
+  </header>
+
+  <!-- Product List Section -->
+  <main class="content">
+    <!-- <h2 class="section-title">Our Handcrafted Treasures</h2> -->
+<section class="products-grid">
+    <div class="product-card" *ngFor="let product of selectedProducts; let i = index"
+        [ngClass]="{ 'featured': (i + 1) % 4 === 0 }">
+        <img [src]="product.imageUrl" alt="{{ product.name }}" />
+
+        <div class="product-overlay">
+            <h3>{{ product.name }}</h3>
+            <p>{{ product.price | currency: 'USD' }}</p>
+                      <!-- Add to Cart Button -->
+           <button
+        *ngIf="!product.quantity"
+        class="add-to-cart-btn"
+        (click)="addToCart(product)"
+      >
+        Add to Cart
+      </button>
+
+      <!-- Show counter once product is added -->
+      <div *ngIf="product.quantity" class="cart-counter">
+        <button (click)="decreaseQuantity(product)" class="qty-btn">−</button>
+        <span class="quantity">{{ product.quantity }}</span>
+        <button (click)="increaseQuantity(product)" class="qty-btn">+</button>
+      </div>
+    </div>
+    </div>
+</section>
+
+  </main>
+
+  <!-- Footer (same as main page) -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="social-icons">
+        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+      </div>
+
+      <p class="footer-text">Rediscover traditional beauty through handcrafted treasures</p>
+
+      <div class="footer-links">
+        <a href="#">About Us</a>
+        <a href="#">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+</div>

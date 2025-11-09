@@ -1,0 +1,65 @@
+.cart-area {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-right: 25px;
+  font-family: "Noto Serif Telugu", serif;
+}
+
+.cart-area a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #6b240c;
+  transition: all 0.3s ease;
+}
+
+.cart-area a:hover {
+  transform: scale(1.05);
+}
+
+.total {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #fff8eb 0%, #fdf3e7 100%);
+  color: #6b240c;
+  font-weight: 600;
+  border-radius: 30px;
+  padding: 8px 18px;
+  box-shadow: 0 3px 8px rgba(212, 175, 55, 0.3);
+  margin-right: 10px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+}
+
+.total:hover {
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.5);
+}
+
+.total span {
+  background: radial-gradient(circle, #ff9e2c, #d4af37, #a8551a);
+  color: #fff9f2;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 4px 7px;
+  margin-left: 10px;
+  min-width: 22px;
+  text-align: center;
+  box-shadow: 0 0 5px rgba(212, 175, 55, 0.6);
+}
+
+.cart-icon {
+  font-size: 24px;
+  background: linear-gradient(90deg, #a8551a, #d4af37, #ff9e2c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.cart-icon:hover {
+  transform: scale(1.15);
+  filter: drop-shadow(0 0 6px #d4af37);
+}

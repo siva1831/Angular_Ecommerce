@@ -1,0 +1,46 @@
+<div class="main-page">
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">
+      <img src="../../assets/images/Logo_ss.png" alt="Ilaa Logo" />
+    </div>
+
+    <div class="search-bar">
+      <app-search></app-search>
+    </div>
+
+    <div class="header-right">
+      <app-login-status class = "mr-4"></app-login-status>
+      <app-cart-status></app-cart-status>
+    </div>
+  </header>
+
+  <!-- Main Section -->
+  <main class="content">
+<div class="categories-container">
+    <div class="category-card" *ngFor="let category of categories" (click)="goToProductDetails(category)">
+        <img [src]="category.imageUrl" alt="{{ category.name }}" />
+        <div class="overlay">
+            <h3>{{ category.name }}</h3>
+        </div>
+    </div>
+</div>
+  </main>
+
+<footer class="footer">
+  <div class="footer-content">
+    <div class="social-icons">
+      <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+    </div>
+
+    <p class="footer-text">Rediscover traditional beauty through handcrafted treasures</p>
+
+    <div class="footer-links">
+      <a href="#">About Us</a>
+      <a href="#">Contact Us</a>
+    </div>
+  </div>
+</footer>
+</div>
